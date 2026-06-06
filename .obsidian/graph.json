@@ -1,0 +1,100 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "tag:#home",
+      "color": {
+        "a": 1,
+        "rgb": 14964566
+      }
+    },
+    {
+      "query": "tag:#moc",
+      "color": {
+        "a": 1,
+        "rgb": 15912795
+      }
+    },
+    {
+      "query": "tag:#core-concepts",
+      "color": {
+        "a": 1,
+        "rgb": 5011624
+      }
+    },
+    {
+      "query": "tag:#programming-languages",
+      "color": {
+        "a": 1,
+        "rgb": 16090392
+      }
+    },
+    {
+      "query": "tag:#runtimes-build",
+      "color": {
+        "a": 1,
+        "rgb": 14964566
+      }
+    },
+    {
+      "query": "tag:#frontend",
+      "color": {
+        "a": 1,
+        "rgb": 7518130
+      }
+    },
+    {
+      "query": "tag:#backend",
+      "color": {
+        "a": 1,
+        "rgb": 5546571
+      }
+    },
+    {
+      "query": "tag:#databases",
+      "color": {
+        "a": 1,
+        "rgb": 15649339
+      }
+    },
+    {
+      "query": "tag:#architecture",
+      "color": {
+        "a": 1,
+        "rgb": 11696546
+      }
+    },
+    {
+      "query": "tag:#dev-tooling",
+      "color": {
+        "a": 1,
+        "rgb": 16752038
+      }
+    },
+    {
+      "query": "tag:#sdlc",
+      "color": {
+        "a": 1,
+        "rgb": 10319197
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.38694832261887263,
+  "close": false
+}

@@ -1,0 +1,223 @@
+{
+  "nodes": [
+    {
+      "id": "home",
+      "type": "file",
+      "file": "Home.md",
+      "x": 0,
+      "y": 0,
+      "width": 280,
+      "height": 130
+    },
+    {
+      "id": "moc0",
+      "type": "file",
+      "file": "00 Maps of Content/Core Concepts (MOC).md",
+      "x": 460,
+      "y": -560,
+      "width": 280,
+      "height": 110
+    },
+    {
+      "id": "moc1",
+      "type": "file",
+      "file": "00 Maps of Content/Programming Languages (MOC).md",
+      "x": 460,
+      "y": -420,
+      "width": 280,
+      "height": 110
+    },
+    {
+      "id": "moc2",
+      "type": "file",
+      "file": "00 Maps of Content/Runtimes & Build Tools (MOC).md",
+      "x": 460,
+      "y": -280,
+      "width": 280,
+      "height": 110
+    },
+    {
+      "id": "moc3",
+      "type": "file",
+      "file": "00 Maps of Content/Frontend & UX (MOC).md",
+      "x": 460,
+      "y": -140,
+      "width": 280,
+      "height": 110
+    },
+    {
+      "id": "moc4",
+      "type": "file",
+      "file": "00 Maps of Content/Backend & APIs (MOC).md",
+      "x": 460,
+      "y": 0,
+      "width": 280,
+      "height": 110
+    },
+    {
+      "id": "moc5",
+      "type": "file",
+      "file": "00 Maps of Content/Databases & Data (MOC).md",
+      "x": 460,
+      "y": 140,
+      "width": 280,
+      "height": 110
+    },
+    {
+      "id": "moc6",
+      "type": "file",
+      "file": "00 Maps of Content/Architecture & Systems (MOC).md",
+      "x": 460,
+      "y": 280,
+      "width": 280,
+      "height": 110
+    },
+    {
+      "id": "moc7",
+      "type": "file",
+      "file": "00 Maps of Content/Dev Environment & Tooling (MOC).md",
+      "x": 460,
+      "y": 420,
+      "width": 280,
+      "height": 110
+    },
+    {
+      "id": "moc8",
+      "type": "file",
+      "file": "00 Maps of Content/SDLC & Practices (MOC).md",
+      "x": 460,
+      "y": 560,
+      "width": 280,
+      "height": 110
+    },
+    {
+      "id": "path0",
+      "type": "file",
+      "file": "Roadmaps/DSA Path.canvas",
+      "x": -360,
+      "y": -150,
+      "width": 300,
+      "height": 110
+    },
+    {
+      "id": "path1",
+      "type": "file",
+      "file": "Roadmaps/Backend & Distributed Path.canvas",
+      "x": -360,
+      "y": -10,
+      "width": 300,
+      "height": 110
+    },
+    {
+      "id": "path2",
+      "type": "file",
+      "file": "Roadmaps/System Design Path.canvas",
+      "x": -360,
+      "y": 130,
+      "width": 300,
+      "height": 110
+    },
+    {
+      "id": "path3",
+      "type": "file",
+      "file": "Roadmaps/Web Path.canvas",
+      "x": -360,
+      "y": 270,
+      "width": 300,
+      "height": 110
+    }
+  ],
+  "edges": [
+    {
+      "id": "em0",
+      "fromNode": "home",
+      "toNode": "moc0",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "em1",
+      "fromNode": "home",
+      "toNode": "moc1",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "em2",
+      "fromNode": "home",
+      "toNode": "moc2",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "em3",
+      "fromNode": "home",
+      "toNode": "moc3",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "em4",
+      "fromNode": "home",
+      "toNode": "moc4",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "em5",
+      "fromNode": "home",
+      "toNode": "moc5",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "em6",
+      "fromNode": "home",
+      "toNode": "moc6",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "em7",
+      "fromNode": "home",
+      "toNode": "moc7",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "em8",
+      "fromNode": "home",
+      "toNode": "moc8",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "ep0",
+      "fromNode": "path0",
+      "toNode": "home",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "ep1",
+      "fromNode": "path1",
+      "toNode": "home",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "ep2",
+      "fromNode": "path2",
+      "toNode": "home",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "ep3",
+      "fromNode": "path3",
+      "toNode": "home",
+      "fromSide": "right",
+      "toSide": "left"
+    }
+  ]
+}

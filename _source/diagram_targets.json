@@ -1,0 +1,370 @@
+[
+  {
+    "filename": "Array",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "Loop",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "Object",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "Class",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "Inheritance",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "Encapsulation",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "Polymorphism",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "Abstraction",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "Compiler",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "Interpreter",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "Transpiler",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "JIT",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "Virtual machine",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "API",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "Recursion",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "Concurrency",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "Asynchronous vs synchronous",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "Thread",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "Object-oriented programming",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "State",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "Stateful vs stateless",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "Encryption vs encoding vs hashing",
+    "folder": "01 Core Concepts"
+  },
+  {
+    "filename": "SQL",
+    "folder": "02 Programming Languages"
+  },
+  {
+    "filename": "JVM",
+    "folder": "03 Runtimes & Build Tools"
+  },
+  {
+    "filename": "Maven",
+    "folder": "03 Runtimes & Build Tools"
+  },
+  {
+    "filename": "Vite",
+    "folder": "03 Runtimes & Build Tools"
+  },
+  {
+    "filename": "Build process",
+    "folder": "03 Runtimes & Build Tools"
+  },
+  {
+    "filename": "Full-stack",
+    "folder": "04 Frontend, UI & UX"
+  },
+  {
+    "filename": "DOM",
+    "folder": "04 Frontend, UI & UX"
+  },
+  {
+    "filename": "SPA",
+    "folder": "04 Frontend, UI & UX"
+  },
+  {
+    "filename": "SSR",
+    "folder": "04 Frontend, UI & UX"
+  },
+  {
+    "filename": "Progressive Web App",
+    "folder": "04 Frontend, UI & UX"
+  },
+  {
+    "filename": "State management",
+    "folder": "04 Frontend, UI & UX"
+  },
+  {
+    "filename": "Server",
+    "folder": "05 Backend, APIs & Servers"
+  },
+  {
+    "filename": "Client",
+    "folder": "05 Backend, APIs & Servers"
+  },
+  {
+    "filename": "Client-server model",
+    "folder": "05 Backend, APIs & Servers"
+  },
+  {
+    "filename": "HTTP",
+    "folder": "05 Backend, APIs & Servers"
+  },
+  {
+    "filename": "REST API",
+    "folder": "05 Backend, APIs & Servers"
+  },
+  {
+    "filename": "GraphQL",
+    "folder": "05 Backend, APIs & Servers"
+  },
+  {
+    "filename": "HTTP methods",
+    "folder": "05 Backend, APIs & Servers"
+  },
+  {
+    "filename": "Status code",
+    "folder": "05 Backend, APIs & Servers"
+  },
+  {
+    "filename": "Authentication vs authorization",
+    "folder": "05 Backend, APIs & Servers"
+  },
+  {
+    "filename": "JWT",
+    "folder": "05 Backend, APIs & Servers"
+  },
+  {
+    "filename": "OAuth",
+    "folder": "05 Backend, APIs & Servers"
+  },
+  {
+    "filename": "Flask",
+    "folder": "05 Backend, APIs & Servers"
+  },
+  {
+    "filename": "MVC",
+    "folder": "05 Backend, APIs & Servers"
+  },
+  {
+    "filename": "ORM",
+    "folder": "05 Backend, APIs & Servers"
+  },
+  {
+    "filename": "Load balancer",
+    "folder": "05 Backend, APIs & Servers"
+  },
+  {
+    "filename": "Database",
+    "folder": "06 Databases & Data"
+  },
+  {
+    "filename": "Relational database",
+    "folder": "06 Databases & Data"
+  },
+  {
+    "filename": "NoSQL database",
+    "folder": "06 Databases & Data"
+  },
+  {
+    "filename": "PostgreSQL",
+    "folder": "06 Databases & Data"
+  },
+  {
+    "filename": "MySQL",
+    "folder": "06 Databases & Data"
+  },
+  {
+    "filename": "SQLite",
+    "folder": "06 Databases & Data"
+  },
+  {
+    "filename": "Schema",
+    "folder": "06 Databases & Data"
+  },
+  {
+    "filename": "Index",
+    "folder": "06 Databases & Data"
+  },
+  {
+    "filename": "Join",
+    "folder": "06 Databases & Data"
+  },
+  {
+    "filename": "Transaction",
+    "folder": "06 Databases & Data"
+  },
+  {
+    "filename": "ACID",
+    "folder": "06 Databases & Data"
+  },
+  {
+    "filename": "Normalization",
+    "folder": "06 Databases & Data"
+  },
+  {
+    "filename": "Data pipeline",
+    "folder": "06 Databases & Data"
+  },
+  {
+    "filename": "Vector database",
+    "folder": "06 Databases & Data"
+  },
+  {
+    "filename": "Software architecture",
+    "folder": "07 Architecture & Systems"
+  },
+  {
+    "filename": "Monolith",
+    "folder": "07 Architecture & Systems"
+  },
+  {
+    "filename": "Microservices",
+    "folder": "07 Architecture & Systems"
+  },
+  {
+    "filename": "Monolith vs microservices",
+    "folder": "07 Architecture & Systems"
+  },
+  {
+    "filename": "Serverless",
+    "folder": "07 Architecture & Systems"
+  },
+  {
+    "filename": "API gateway",
+    "folder": "07 Architecture & Systems"
+  },
+  {
+    "filename": "Message queue",
+    "folder": "07 Architecture & Systems"
+  },
+  {
+    "filename": "Event-driven architecture",
+    "folder": "07 Architecture & Systems"
+  },
+  {
+    "filename": "Horizontal vs vertical scaling",
+    "folder": "07 Architecture & Systems"
+  },
+  {
+    "filename": "Cloud computing",
+    "folder": "07 Architecture & Systems"
+  },
+  {
+    "filename": "CDN",
+    "folder": "07 Architecture & Systems"
+  },
+  {
+    "filename": "GUI",
+    "folder": "08 Dev Environment & Tooling"
+  },
+  {
+    "filename": "Git",
+    "folder": "08 Dev Environment & Tooling"
+  },
+  {
+    "filename": "Version control",
+    "folder": "08 Dev Environment & Tooling"
+  },
+  {
+    "filename": "Commit",
+    "folder": "08 Dev Environment & Tooling"
+  },
+  {
+    "filename": "Branch",
+    "folder": "08 Dev Environment & Tooling"
+  },
+  {
+    "filename": "Merge",
+    "folder": "08 Dev Environment & Tooling"
+  },
+  {
+    "filename": "GitHub",
+    "folder": "08 Dev Environment & Tooling"
+  },
+  {
+    "filename": "Container",
+    "folder": "08 Dev Environment & Tooling"
+  },
+  {
+    "filename": "Image",
+    "folder": "08 Dev Environment & Tooling"
+  },
+  {
+    "filename": "Virtual environment",
+    "folder": "08 Dev Environment & Tooling"
+  },
+  {
+    "filename": "SDLC",
+    "folder": "09 SDLC & Practices"
+  },
+  {
+    "filename": "Agile",
+    "folder": "09 SDLC & Practices"
+  },
+  {
+    "filename": "Waterfall",
+    "folder": "09 SDLC & Practices"
+  },
+  {
+    "filename": "Scrum",
+    "folder": "09 SDLC & Practices"
+  },
+  {
+    "filename": "Sprint",
+    "folder": "09 SDLC & Practices"
+  },
+  {
+    "filename": "Requirements",
+    "folder": "09 SDLC & Practices"
+  },
+  {
+    "filename": "CI",
+    "folder": "09 SDLC & Practices"
+  },
+  {
+    "filename": "DevOps",
+    "folder": "09 SDLC & Practices"
+  },
+  {
+    "filename": "Deployment",
+    "folder": "09 SDLC & Practices"
+  }
+]

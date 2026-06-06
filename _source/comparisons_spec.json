@@ -1,0 +1,137 @@
+[
+  {
+    "filename": "SQL vs NoSQL",
+    "folder": "10 Comparisons & Cheat Sheets",
+    "title": "SQL vs NoSQL",
+    "left": "SQL",
+    "right": "NoSQL database",
+    "frontmatter": "---\ntitle: \"SQL vs NoSQL\"\ntags: [\"comparison\", \"type/comparison\", \"topic/data\"]\nstatus: new\nlevel: intermediate\n---",
+    "footer": "*A cheat sheet · part of [[Comparisons & Cheat Sheets (MOC)|Comparisons]]*"
+  },
+  {
+    "filename": "REST vs GraphQL",
+    "folder": "10 Comparisons & Cheat Sheets",
+    "title": "REST vs GraphQL",
+    "left": "REST API",
+    "right": "GraphQL",
+    "frontmatter": "---\ntitle: \"REST vs GraphQL\"\ntags: [\"comparison\", \"type/comparison\", \"topic/web\"]\nstatus: new\nlevel: intermediate\n---",
+    "footer": "*A cheat sheet · part of [[Comparisons & Cheat Sheets (MOC)|Comparisons]]*"
+  },
+  {
+    "filename": "Monolith vs Microservices",
+    "folder": "10 Comparisons & Cheat Sheets",
+    "title": "Monolith vs Microservices",
+    "left": "Monolith",
+    "right": "Microservices",
+    "frontmatter": "---\ntitle: \"Monolith vs Microservices\"\ntags: [\"comparison\", \"type/comparison\", \"topic/architecture\"]\nstatus: new\nlevel: advanced\n---",
+    "footer": "*A cheat sheet · part of [[Comparisons & Cheat Sheets (MOC)|Comparisons]]*"
+  },
+  {
+    "filename": "TCP vs UDP",
+    "folder": "10 Comparisons & Cheat Sheets",
+    "title": "TCP vs UDP",
+    "left": "TCP",
+    "right": "UDP",
+    "frontmatter": "---\ntitle: \"TCP vs UDP\"\ntags: [\"comparison\", \"type/comparison\", \"topic/performance\"]\nstatus: new\nlevel: intermediate\n---",
+    "footer": "*A cheat sheet · part of [[Comparisons & Cheat Sheets (MOC)|Comparisons]]*"
+  },
+  {
+    "filename": "Compiled vs Interpreted",
+    "folder": "10 Comparisons & Cheat Sheets",
+    "title": "Compiled vs Interpreted",
+    "left": "Compiler",
+    "right": "Interpreter",
+    "frontmatter": "---\ntitle: \"Compiled vs Interpreted\"\ntags: [\"comparison\", \"type/comparison\"]\nstatus: new\nlevel: beginner\n---",
+    "footer": "*A cheat sheet · part of [[Comparisons & Cheat Sheets (MOC)|Comparisons]]*"
+  },
+  {
+    "filename": "Stack vs Queue",
+    "folder": "10 Comparisons & Cheat Sheets",
+    "title": "Stack vs Queue",
+    "left": "Stack",
+    "right": "Queue",
+    "frontmatter": "---\ntitle: \"Stack vs Queue\"\ntags: [\"comparison\", \"type/comparison\", \"topic/data\"]\nstatus: new\nlevel: beginner\n---",
+    "footer": "*A cheat sheet · part of [[Comparisons & Cheat Sheets (MOC)|Comparisons]]*"
+  },
+  {
+    "filename": "Container vs Virtual machine",
+    "folder": "10 Comparisons & Cheat Sheets",
+    "title": "Container vs Virtual machine",
+    "left": "Container",
+    "right": "Virtual machine",
+    "frontmatter": "---\ntitle: \"Container vs Virtual machine\"\ntags: [\"comparison\", \"type/comparison\", \"topic/devops\"]\nstatus: new\nlevel: intermediate\n---",
+    "footer": "*A cheat sheet · part of [[Comparisons & Cheat Sheets (MOC)|Comparisons]]*"
+  },
+  {
+    "filename": "Array vs Linked list",
+    "folder": "10 Comparisons & Cheat Sheets",
+    "title": "Array vs Linked list",
+    "left": "Array",
+    "right": "Linked list",
+    "frontmatter": "---\ntitle: \"Array vs Linked list\"\ntags: [\"comparison\", \"type/comparison\", \"topic/data\"]\nstatus: new\nlevel: intermediate\n---",
+    "footer": "*A cheat sheet · part of [[Comparisons & Cheat Sheets (MOC)|Comparisons]]*"
+  },
+  {
+    "filename": "Frontend vs Backend",
+    "folder": "10 Comparisons & Cheat Sheets",
+    "title": "Frontend vs Backend",
+    "left": "Frontend",
+    "right": "Backend",
+    "frontmatter": "---\ntitle: \"Frontend vs Backend\"\ntags: [\"comparison\", \"type/comparison\", \"topic/web\"]\nstatus: new\nlevel: beginner\n---",
+    "footer": "*A cheat sheet · part of [[Comparisons & Cheat Sheets (MOC)|Comparisons]]*"
+  },
+  {
+    "filename": "Library vs Framework",
+    "folder": "10 Comparisons & Cheat Sheets",
+    "title": "Library vs Framework",
+    "left": "Library",
+    "right": "Framework",
+    "frontmatter": "---\ntitle: \"Library vs Framework\"\ntags: [\"comparison\", \"type/comparison\"]\nstatus: new\nlevel: beginner\n---",
+    "footer": "*A cheat sheet · part of [[Comparisons & Cheat Sheets (MOC)|Comparisons]]*"
+  },
+  {
+    "filename": "Git vs GitHub",
+    "folder": "10 Comparisons & Cheat Sheets",
+    "title": "Git vs GitHub",
+    "left": "Git",
+    "right": "GitHub",
+    "frontmatter": "---\ntitle: \"Git vs GitHub\"\ntags: [\"comparison\", \"type/comparison\"]\nstatus: new\nlevel: beginner\n---",
+    "footer": "*A cheat sheet · part of [[Comparisons & Cheat Sheets (MOC)|Comparisons]]*"
+  },
+  {
+    "filename": "OOP vs Functional programming",
+    "folder": "10 Comparisons & Cheat Sheets",
+    "title": "OOP vs Functional programming",
+    "left": "Object-oriented programming",
+    "right": "Functional programming",
+    "frontmatter": "---\ntitle: \"OOP vs Functional programming\"\ntags: [\"comparison\", \"type/comparison\"]\nstatus: new\nlevel: intermediate\n---",
+    "footer": "*A cheat sheet · part of [[Comparisons & Cheat Sheets (MOC)|Comparisons]]*"
+  },
+  {
+    "filename": "Agile vs Waterfall",
+    "folder": "10 Comparisons & Cheat Sheets",
+    "title": "Agile vs Waterfall",
+    "left": "Agile",
+    "right": "Waterfall",
+    "frontmatter": "---\ntitle: \"Agile vs Waterfall\"\ntags: [\"comparison\", \"type/comparison\"]\nstatus: new\nlevel: beginner\n---",
+    "footer": "*A cheat sheet · part of [[Comparisons & Cheat Sheets (MOC)|Comparisons]]*"
+  },
+  {
+    "filename": "Relational vs NoSQL databases",
+    "folder": "10 Comparisons & Cheat Sheets",
+    "title": "Relational vs NoSQL databases",
+    "left": "Relational database",
+    "right": "NoSQL database",
+    "frontmatter": "---\ntitle: \"Relational vs NoSQL databases\"\ntags: [\"comparison\", \"type/comparison\", \"topic/data\"]\nstatus: new\nlevel: intermediate\n---",
+    "footer": "*A cheat sheet · part of [[Comparisons & Cheat Sheets (MOC)|Comparisons]]*"
+  },
+  {
+    "filename": "Unit vs Integration testing",
+    "folder": "10 Comparisons & Cheat Sheets",
+    "title": "Unit vs Integration testing",
+    "left": "Unit test",
+    "right": "Integration test",
+    "frontmatter": "---\ntitle: \"Unit vs Integration testing\"\ntags: [\"comparison\", \"type/comparison\", \"topic/testing\"]\nstatus: new\nlevel: intermediate\n---",
+    "footer": "*A cheat sheet · part of [[Comparisons & Cheat Sheets (MOC)|Comparisons]]*"
+  }
+]

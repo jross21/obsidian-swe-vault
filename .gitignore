@@ -1,0 +1,14 @@
+# --- Obsidian: keep shared config (committed), ignore personal/local state ---
+# Committed on purpose: app.json, appearance.json, community-plugins.json,
+# core-plugins.json, graph.json, snippets/  (these make the vault "just work")
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/
+.obsidian/themes/
+.obsidian/cache
+
+# --- OS / editor / misc ---
+.DS_Store
+.trash/
+*.tmp
+*~

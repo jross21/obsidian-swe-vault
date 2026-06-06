@@ -1,0 +1,38 @@
+/* ============================================================
+   SWE Knowledge Vault — custom theme snippet
+   Toggle in Settings → Appearance → CSS snippets → vault-theme
+   ============================================================ */
+
+/* --- Callouts: tune the accent colors used by the note template --- */
+.callout[data-callout="abstract"] { --callout-color: 124, 122, 168; }   /* one-liner */
+.callout[data-callout="tip"]      { --callout-color: 84, 162, 75; }     /* why it matters */
+.callout[data-callout="warning"]  { --callout-color: 228, 87, 86; }     /* pitfalls */
+.callout[data-callout="question"] { --callout-color: 245, 133, 24; }    /* flashcards */
+.callout[data-callout="info"]     { --callout-color: 76, 120, 168; }    /* learn more */
+.callout { border-radius: 8px; }
+
+/* --- Category tag pills: match the graph color groups --- */
+a.tag[href^="#core-concepts"]         { background:#4C78A8; color:#fff; }
+a.tag[href^="#programming-languages"] { background:#F58518; color:#fff; }
+a.tag[href^="#runtimes-build"]        { background:#E45756; color:#fff; }
+a.tag[href^="#frontend"]              { background:#72B7B2; color:#222; }
+a.tag[href^="#backend"]               { background:#54A24B; color:#fff; }
+a.tag[href^="#databases"]             { background:#EECA3B; color:#222; }
+a.tag[href^="#architecture"]          { background:#B279A2; color:#fff; }
+a.tag[href^="#dev-tooling"]           { background:#FF9DA6; color:#222; }
+a.tag[href^="#sdlc"]                  { background:#9D755D; color:#fff; }
+a.tag[href^="#topic"]                 { background:transparent; border:1px solid var(--text-muted); }
+a.tag[href^="#stub"]                  { background:#8A8A8A; color:#fff; }
+a.tag { border-radius: 12px; padding: 1px 8px; font-size: .8em; }
+
+/* --- Difficulty: color the `level` property value --- */
+.metadata-property[data-property-key="level"] .metadata-property-value { font-weight: 600; }
+
+/* --- Tables (comparison cheat-sheets) --- */
+.markdown-rendered table { width: 100%; }
+.markdown-rendered thead th { background: var(--background-secondary-alt); }
+.markdown-rendered tbody tr:nth-child(odd) { background: var(--background-secondary); }
+
+/* --- Readability --- */
+.markdown-rendered h1 { letter-spacing: -0.02em; }
+.markdown-rendered blockquote { border-left-width: 3px; }

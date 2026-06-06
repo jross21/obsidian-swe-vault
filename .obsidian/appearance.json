@@ -1,0 +1,8 @@
+{
+  "enabledCssSnippets": [
+    "vault-theme"
+  ],
+  "cssTheme": "Minimal",
+  "accentColor": "#a14ce6",
+  "theme": "moonstone"
+}

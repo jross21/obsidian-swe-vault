@@ -1,0 +1,9 @@
+{
+  "useMarkdownLinks": false,
+  "newLinkFormat": "shortest",
+  "attachmentFolderPath": "_source",
+  "alwaysUpdateLinks": true,
+  "showInlineTitle": true,
+  "showUnsupportedFiles": false,
+  "promptDelete": false
+}
